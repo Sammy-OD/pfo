@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SammyOD • Full-Stack Developer</title>
+    <meta name="description" content="Sammy — Full-stack developer. Node.js, APIs, bots, and web apps." />
+    <!-- Tailwind Play CDN: quick utilities, great for GitHub Pages prototypes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: { 'brand': '#7dd3fc' }
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui']
+          }
+        }
+      }
+    </script>
+    <style>
+      :root{
+        --bg:#071026; --panel:rgba(255,255,255,0.03); --accent:#7dd3fc; --accent-2:#60a5fa; --text:#e6eef8; --muted:#94a3b8; --glass:rgba(255,255,255,0.02);
+      }
+      /* restore site background and basic color helpers */
+      html, body { background-color: var(--bg); }
+      body{background:linear-gradient(180deg,var(--bg) 0%, #07182a 100%);} 
+      .text-default{color:var(--text)!important}
+      .text-muted{color:var(--muted)!important}
+      .text-accent{color:var(--accent)!important}
+      .bg-panel{background:var(--panel)!important}
+      .border-glass{border-color:var(--glass)!important}
+      .btn-accent{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#042028}
+    </style>
+  </head>
+  <body>
+    <header class="border-b border-white/5">
+      <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a class="text-lg font-semibold text-white" href="#">Sammy</a>
+        <nav class="flex gap-3 items-center">
+          <a class="text-sm text-gray-300 px-2 py-1 rounded hover:bg-white/3" href="#about">About</a>
+          <a class="text-sm text-gray-300 px-2 py-1 rounded hover:bg-white/3" href="#stack">Tech Stack</a>
+          <a class="text-sm text-gray-300 px-2 py-1 rounded hover:bg-white/3" href="#projects">Projects</a>
+          <a class="text-sm text-gray-300 px-2 py-1 rounded hover:bg-white/3" href="#experience">Experience</a>
+          <a class="text-sm text-gray-300 px-2 py-1 rounded hover:bg-white/3" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="bg-gradient-to-b from-slate-900/40 to-slate-900 py-12">
+        <div class="max-w-5xl mx-auto px-6 grid gap-8 md:grid-cols-[1fr_minmax(240px,320px)] items-start">
+          <div class="max-w-3xl">
+            <h1 class="text-3xl md:text-4xl font-bold text-white leading-tight">Hi, I'm Sammy — I build reliable web products</h1>
+            <p class="text-gray-300 mt-4">Full-stack developer focused on Node.js backends, integrations, and pragmatic frontends that ship.</p>
+            <p class="text-gray-300 mt-3"><span class="font-semibold">Open to:</span> Freelance · Contract · Collaborations</p>
+            <div class="mt-6 flex gap-3">
+              <a href="#projects" class="inline-flex items-center px-4 py-2 bg-brand text-slate-900 rounded-lg font-semibold">See projects</a>
+              <a href="#contact" class="inline-flex items-center px-4 py-2 border border-white/5 text-white rounded-lg">Contact me</a>
+            </div>
+          </div>
+          <aside>
+            <div class="bg-white/3 p-4 rounded-xl border border-white/5">
+              <h4 class="text-white font-semibold">Experience</h4>
+              <p class="text-gray-300 mt-2">5+ years building web services and automations.</p>
+              <ul class="text-gray-300 list-disc pl-5 mt-3 space-y-1">
+                <li>Node.js & Express</li>
+                <li>PHP & Laravel</li>
+                <li>APIs, Webhooks, Integrations</li>
+                <li>React / Vue</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="max-w-5xl mx-auto px-6 py-10">
+        <h2 class="text-2xl font-semibold text-white">About</h2>
+        <p class="text-gray-300 mt-3">I'm a pragmatic developer who values clear APIs, readable code, and automation that saves time. I work on both backend services and small front-end interfaces.</p>
+      </section>
+
+      <section id="stack" class="max-w-5xl mx-auto px-6 py-10">
+        <h2 class="text-2xl font-semibold text-white">Tech Stack</h2>
+        <div class="flex flex-wrap gap-3 mt-4">
+          <span class="px-3 py-1 rounded-full bg-white/5 text-gray-200">Node.js</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 text-gray-200">Express</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 text-gray-200">PHP</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 text-gray-200">Laravel</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 text-gray-200">APIs</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 text-gray-200">Postgres</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 text-gray-200">Mysql</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 text-gray-200">Redis</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 text-gray-200">Docker</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 text-gray-200">React</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 text-gray-200">Vue</span>
+        </div>
+      </section>
+
+      <section id="projects" class="max-w-5xl mx-auto px-6 py-10">
+        <h2 class="text-2xl font-semibold text-white">Selected Projects</h2>
+        <div class="mt-6 grid gap-6 sm:grid-cols-2">
+          <article class="bg-white/5 rounded-xl overflow-hidden border border-white/5">
+            <!-- <img class="w-full h-44 object-cover" src="https://via.placeholder.com/640x360?text=vue-datatable" alt="vue-datatable screenshot"/> -->
+            <div class="p-4">
+              <h3 class="text-white font-semibold">Vue Datatable</h3>
+              <p class="text-gray-300 mt-2">A Vue 3 component for creating customizable and feature-rich data tables: sorting, filtering, pagination, and custom cell renderers.</p>
+              <a class="text-brand underline" href="https://www.npmjs.com/package/@sammyod/vue-datatable" target="_blank" rel="noopener">Demo (npm)</a></p>
+              <div class="mt-3 flex flex-wrap gap-2 text-sm">
+                <span class="px-2 py-1 rounded-full bg-white">Vue 3</span>
+                <span class="px-2 py-1 rounded-full bg-white">TypeScript</span>
+                <span class="px-2 py-1 rounded-full bg-white">Composable</span>
+                <span class="px-2 py-1 rounded-full bg-white">Accessible</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-white/5 rounded-xl overflow-hidden border border-white/5">
+            <!-- <img class="w-full h-44 object-cover" src="https://via.placeholder.com/640x360?text=qr-generator" alt="QR Generator screenshot"/> -->
+            <div class="p-4">
+              <h3 class="text-white font-semibold">QR Generator</h3>
+              <p class="text-gray-300 mt-2">A React application for generating QR codes efficiently and without hassle.</p>
+              <a class="text-brand underline" href="https://qr-crafter.netlify.app/" target="_blank" rel="noopener">Link</a></p>
+              <div class="mt-3 flex flex-wrap gap-2 text-sm">
+                <span class="px-2 py-1 rounded-full bg-white">React</span>
+                <span class="px-2 py-1 rounded-full bg-white">TypeScript</span>
+                <span class="px-2 py-1 rounded-full bg-white">Tailwind</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-white/5 rounded-xl overflow-hidden border border-white/5">
+            <!-- <img class="w-full h-44 object-cover" src="https://via.placeholder.com/640x360?text=iraters-landing-page" alt="iRaters Landing Page screenshot"/> -->
+            <div class="p-4">
+              <h3 class="text-white font-semibold">iRaters Landing Page (Collaboration)</h3>
+              <p class="text-gray-300 mt-2">A landing page for the iRaters platform, designed to provide an engaging and informative user experience.</p>
+              <a class="text-brand underline" href="https://iraters.co/" target="_blank" rel="noopener">Link</a></p>
+              <div class="mt-3 flex flex-wrap gap-2 text-sm">
+                <span class="px-2 py-1 rounded-full bg-white">React</span>
+                <span class="px-2 py-1 rounded-full bg-white">TypeScript</span>
+                <span class="px-2 py-1 rounded-full bg-white">Tailwind</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-white/5 rounded-xl overflow-hidden border border-white/5">
+            <!-- <img class="w-full h-44 object-cover" src="https://via.placeholder.com/640x360?text=iraters-dashboard" alt="iRaters Dashboard screenshot"/> -->
+            <div class="p-4">
+              <h3 class="text-white font-semibold">iRaters Dashboard</h3>
+              <p class="text-gray-300 mt-2">A comprehensive dashboard for the iRaters platform, providing real-time insights and analytics for effective decision-making.</p>
+              
+              <div class="mt-6 flex flex-wrap gap-2 text-sm">
+                <span class="px-2 py-1 rounded-full bg-white">React</span>
+                <span class="px-2 py-1 rounded-full bg-white">TypeScript</span>
+                <span class="px-2 py-1 rounded-full bg-white">Tailwind</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-white/5 rounded-xl overflow-hidden border border-white/5">
+            <!-- <img class="w-full h-44 object-cover" src="https://via.placeholder.com/640x360?text=iraters-backend" alt="iRaters Backend screenshot"/> -->
+            <div class="p-4">
+              <h3 class="text-white font-semibold">iRaters Backend</h3>
+              <p class="text-gray-300 mt-2">A robust backend system for the iRaters platform, ensuring seamless data management, security, and scalability.</p>
+              
+              <div class="mt-6 flex flex-wrap gap-2 text-sm">
+                <span class="px-2 py-1 rounded-full bg-white">Node.js</span>
+                <span class="px-2 py-1 rounded-full bg-white">Express</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="max-w-5xl mx-auto px-6 py-10">
+        <h2 class="text-2xl font-semibold text-white">Experience</h2>
+        <div class="mt-6 space-y-6">
+
+          <div class="pl-4 border-l-2 border-white/5">
+            <h4 class="text-white font-semibold">The Fountain of Life Church (TFOLC) — Web Engineer</h4>
+            <p class="text-gray-400 text-sm">Jun 2023 — Present</p>
+            <ul class="list-disc pl-5 text-gray-300 mt-3 space-y-1">
+              <li>Design, develop, and maintain responsive, user-centric web applications using React and Vue ensuring consistent performance and visual appeal across devices and browsers.</li>
+              <li>Manage hosting, performance optimization, and uptime of organizational websites and internal staff applications.</li>
+              <li>Develop and implement comprehensive cloud security strategies, including access control, data encryption, threat detection, and IP blacklisting.</li>
+              <li>Developed and maintain an Employee Leave Management Portal, streamlining leave processing and reducing administrative overhead by 50%.</li>
+              <li>Built a Vue-based car ticketing application for efficient event and parking management within a premises.</li>
+              <li>Designed and implemented a Believers Class web application with automated grading capabilities, streamlining assessments and eliminating manual grading.</li>
+            </ul>
+          </div>
+
+          <div class="pl-4 border-l-2 border-white/5">
+            <h4 class="text-white font-semibold">Cephas I.T. — Web Developer</h4>
+            <p class="text-gray-400 text-sm">Jun 2020 — May 2023</p>
+            <ul class="list-disc pl-5 text-gray-300 mt-3 space-y-1">
+              <li>Designed dynamic client-side JavaScript to build web forms, page navigation, and form validation.</li>
+              <li>Collaborated with product, engineering, QA, and customers to iterate and improve live web interfaces.</li>
+              <li>Designed modular, skinnable, and localizable UI components for reuse across projects.</li>
+              <li>Created responsive pages to minimize resizing, panning, and scrolling on small screens.</li>
+              <li>Implemented performance improvements and faster delivery practices under tight deadlines.</li>
+              <li>Reviewed client requirements to assess feasibility within time and cost constraints.</li>
+            </ul>
+          </div>
+
+          <div class="pl-4 border-l-2 border-white/5">
+            <h4 class="text-white font-semibold">Nigerite Limited — Web Developer Intern</h4>
+            <p class="text-gray-400 text-sm">Oct 2017 — Mar 2018</p>
+            <ul class="list-disc pl-5 text-gray-300 mt-3 space-y-1">
+              <li>Created static wireframes to present application structure and flow to business users.</li>
+              <li>Refined user experience by implementing responsive modules and interfaces across device breakpoints.</li>
+              <li>Worked with Product Managers to test software, fix bugs, and document processes, increasing efficiency by 18%.</li>
+              <li>Designed full-color static mockups matching brand standards for stakeholder presentations.</li>
+              <li>Tested across multiple browsers and devices to ensure cross-browser compatibility and responsiveness.</li>
+            </ul>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="contact" class="max-w-5xl mx-auto px-6 py-10">
+        <h2 class="text-2xl font-semibold text-white">Contact</h2>
+        <p class="text-gray-300 mt-3">Email: <a class="text-brand underline" href="mailto:odunlamisamuel4@gmail.com">odunlamisamuel4@gmail.com</a></p>
+        <p class="text-gray-300">GitHub: <a class="text-brand underline" href="https://github.com/Sammy-OD">github.com/Sammy-OD</a></p>
+        <p class="text-gray-300">Phone: <a class="text-brand underline" href="tel:+2347037350226">+234 703 735 0226</a></p>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/5">
+      <div class="max-w-5xl mx-auto px-6 py-6 text-center">
+        <small class="text-gray-400">© 2026 SammyOD</small>
+      </div>
+    </footer>
+  </body>
+</html>
